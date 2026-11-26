@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Passer la commande | SHOES SHOP</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <a href="index.html" class="logo">SHOES<span>SHOP.</span></a>
+
+        <nav class="navbar">
+            <a href="index.html">Accueil</a>
+            <a href="homme.html">Homme</a>
+            <a href="femme.html">Femme</a>
+            <a href="montres.html">Montres</a>
+        </nav>
+
+        <a href="cart.html" class="cart-link">
+            Panier <span id="cart-count">0</span>
+        </a>
+    </header>
+
+    <!-- CHECKOUT -->
+    <main class="checkout-page">
+
+        <div class="checkout-heading">
+            <p class="eyebrow">DERNIÈRE ÉTAPE</p>
+            <h1>Finaliser ma commande</h1>
+            <p>Remplissez vos informations pour recevoir votre commande.</p>
+        </div>
+
+        <div class="checkout-layout">
+
+            <!-- CUSTOMER FORM -->
+            <section class="checkout-form-container">
+
+                <h2>Informations de livraison</h2>
+
+                <form id="checkout-form">
+
+                    <div class="form-group">
+                        <label for="customer-name">Nom et prénom *</label>
+                        <input
+                            type="text"
+                            id="customer-name"
+                            name="customer-name"
+                            placeholder="Votre nom complet"
+                            required
+                            minlength="3"
+                            autocomplete="name"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customer-phone">Téléphone *</label>
+                        <input
+                            type="tel"
+                            id="customer-phone"
+                            name="customer-phone"
+                            placeholder="Exemple : 55 123 456"
+                            required
+                            pattern="[0-9 +()-]{8,20}"
+                            autocomplete="tel"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="governorate">Gouvernorat *</label>
+                        <select id="governorate" name="governorate" required>
+                            <option value="">Choisir un gouvernorat</option>
+                            <option>Tunis</option>
+                            <option>Ariana</option>
+                            <option>Ben Arous</option>
+                            <option>Manouba</option>
+                            <option>Nabeul</option>
+                            <option>Bizerta</option>
+                            <option>Béja</option>
+                            <option>Jendouba</option>
+                            <option>Le Kef</option>
+                            <option>Siliana</option>
+                            <option>Sousse</option>
+                            <option>Monastir</option>
+                            <option>Mahdia</option>
+                            <option>Sfax</option>
+                            <option>Kairouan</option>
+                            <option>Kasserine</option>
+                            <option>Sidi Bouzid</option>
+                            <option>Gafsa</option>
+                            <option>Tozeur</option>
+                            <option>Kebili</option>
+                            <option>Gabès</option>
+                            <option>Médenine</option>
+                            <option>Tataouine</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customer-city">Ville / Délégation *</label>
+                        <input
+                            type="text"
+                            id="customer-city"
+                            name="customer-city"
+                            placeholder="Votre ville"
+                            required
+                            autocomplete="address-level2"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customer-address">Adresse complète *</label>
+                        <textarea
+                            id="customer-address"
+                            name="customer-address"
+                            rows="4"
+                            placeholder="Rue, numéro, quartier, repère..."
+                            required
+                            autocomplete="street-address"
+                        ></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customer-notes">Remarques (facultatif)</label>
+                        <textarea
+                            id="customer-notes"
+                            name="customer-notes"
+                            rows="3"
+                            placeholder="Informations supplémentaires..."
+                        ></textarea>
+                    </div>
+
+                    <div class="payment-method">
+                        <h3>Mode de paiement</h3>
+                        <label>
+                            <input type="radio" checked disabled>
+                            Paiement à la livraison
+                        </label>
+                        <p>Vous payez lorsque vous recevez votre commande.</p>
+                    </div>
+
+                    <button type="submit" class="place-order-btn">
+                        Confirmer ma commande
+                    </button>
+
+                    <p class="checkout-privacy">
+                        En confirmant, vous acceptez d'envoyer vos informations
+                        de livraison à SHOES SHOP.
+                    </p>
+
+                    <p id="checkout-message" role="status" aria-live="polite"></p>
+
+                </form>
+            </section>
+
+            <!-- ORDER SUMMARY -->
+            <aside class="checkout-summary">
+
+                <h2>Votre commande</h2>
+
+                <div id="checkout-items"></div>
+
+                <div class="checkout-total-line">
+                    <span>Sous-total</span>
+                    <strong id="checkout-subtotal">0.000 DT</strong>
+                </div>
+
+                <div class="checkout-total-line">
+                    <span>Livraison</span>
+                    <strong>À confirmer</strong>
+                </div>
+
+                <div class="checkout-grand-total">
+                    <span>Total provisoire</span>
+                    <strong id="checkout-total">0.000 DT</strong>
+                </div>
+
+                <a href="cart.html" class="back-to-cart">
+                    ← Modifier mon panier
+                </a>
+
+            </aside>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="copyright">
+            © 2026 SHOES SHOP. Tous droits réservés.
+        </div>
+    </footer>
+
+    <!-- Supabase library -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<!-- Supabase connection -->
+<script src="js/supabase.js"></script>
+
+<!-- Checkout logic -->
+<script src="js/checkout.js"></script>
+
+</body>
+</html>

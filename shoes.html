@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chaussures - SHOES SHOP</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* Navigation */
+        header {
+            background: #171717;
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            display: flex;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f0a500;
+        }
+
+        main {
+            padding: 30px 5%;
+        }
+
+        #shoes-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        .product-card {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+        }
+
+        .product-card h3 {
+            margin-bottom: 10px;
+        }
+
+        .product-price {
+            font-size: 20px;
+            font-weight: bold;
+            color: #c58a00;
+        }
+
+        .product-card button {
+            background: #171717;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 7px;
+            cursor: pointer;
+        }
+
+        .product-card button:hover {
+            background: #c58a00;
+        }
+
+        /* Contact */
+        .contact-section {
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 50px;
+            background: #f5f5f5;
+            border-radius: 12px;
+        }
+
+        .contact-section h2 {
+            margin-bottom: 15px;
+        }
+
+        .contact-section p {
+            margin-bottom: 15px;
+        }
+
+        .contact-section a {
+            text-decoration: none;
+        }
+
+        .phone-link {
+            color: #171717;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .whatsapp-button {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 22px;
+            background: #25D366;
+            color: white;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        /* Social media */
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 25px;
+        }
+
+        .social-links a {
+            display: inline-block;
+            padding: 12px 22px;
+            border-radius: 8px;
+            color: white;
+            font-weight: bold;
+        }
+
+        .instagram-button {
+            background: #E1306C;
+        }
+
+        .facebook-button {
+            background: #1877F2;
+        }
+
+        .instagram-button:hover,
+        .facebook-button:hover,
+        .whatsapp-button:hover {
+            opacity: 0.85;
+        }
+
+        /* Footer */
+        footer {
+            background: #171717;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+            }
+
+            nav {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <h1>SHOES SHOP 👟</h1>
+
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="shoes.html">Chaussures</a>
+            <a href="accessories.html">Accessoires</a>
+            <a href="cart.html">Panier 🛒</a>
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <h2>Notre collection de chaussures 👟</h2>
+
+        <p>Découvrez notre collection de chaussures et sneakers.</p>
+
+        <div id="shoes-list">
+            Chargement des chaussures...
+        </div>
+
+
+        <!-- CONTACT SECTION -->
+        <section class="contact-section">
+
+            <h2>Contactez-nous 📞</h2>
+
+            <p>
+                Besoin d'informations sur nos produits
+                ou votre commande ?
+            </p>
+
+            <p>
+                Téléphone :
+                <a class="phone-link" href="tel:+21655380639">
+                    55 380 639
+                </a>
+            </p>
+
+            <a
+                href="https://wa.me/21655380639"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="whatsapp-button"
+            >
+                💬 Contacter sur WhatsApp
+            </a>
+
+
+            <!-- SOCIAL LINKS -->
+            <div class="social-links">
+
+                <a
+                    href="https://www.instagram.com/shoes_shop.3002320?fqnt=MXkyOGdsdjd6dWNjMw=="
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="instagram-button"
+                >
+                    📸 Instagram
+                </a>
+
+                <a
+                    href="https://www.facebook.com/share/1A6rDLq46s/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="facebook-button"
+                >
+                    👍 Facebook
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>© 2026 SHOES SHOP - Tous droits réservés.</p>
+
+        <p>Chaussures | Accessoires | Contact</p>
+
+        <p>📞 55 380 639</p>
+
+    </footer>
+
+
+    <!-- SCRIPTS -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase.js"></script>
+    <script src="js/shoes.js"></script>
+
+</body>
+</html>

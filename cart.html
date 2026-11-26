@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Panier | SHOES SHOP</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <a href="index.html" class="logo">SHOES<span>SHOP.</span></a>
+
+        <nav class="navbar">
+            <a href="index.html">Accueil</a>
+            <a href="homme.html">Homme</a>
+            <a href="femme.html">Femme</a>
+            <a href="montres.html">Montres</a>
+        </nav>
+
+        <a href="cart.html" class="cart-link">
+            Panier <span id="cart-count">0</span>
+        </a>
+    </header>
+
+    <!-- CART -->
+    <main class="cart-page">
+
+        <div class="cart-heading">
+            <p class="eyebrow">VOTRE SÉLECTION</p>
+            <h1>Mon Panier</h1>
+            <p>Retrouvez les articles que vous avez sélectionnés.</p>
+        </div>
+
+        <div class="cart-layout">
+
+            <section class="cart-products">
+                <div class="cart-products-heading">
+                    <h2>Mes articles</h2>
+                    <span id="cart-items-count">0 article</span>
+                </div>
+
+                <div id="cart-items"></div>
+
+                <a href="index.html" class="continue-shopping">
+                    ← Continuer mes achats
+                </a>
+            </section>
+
+            <aside class="cart-summary">
+                <h2>Résumé de la commande</h2>
+
+                <div class="summary-line">
+                    <span>Sous-total</span>
+                    <strong id="cart-subtotal">0.000 DT</strong>
+                </div>
+
+                <div class="summary-line">
+                    <span>Livraison</span>
+                    <strong>À confirmer</strong>
+                </div>
+
+                <div class="summary-total">
+                    <span>Total</span>
+                    <strong id="cart-total">0.000 DT</strong>
+                </div>
+
+                <a href="checkout.html" class="checkout-btn" id="checkout-btn">
+                    Passer la commande
+                </a>
+
+                <p class="payment-note">
+                    Paiement à la livraison
+                </p>
+            </aside>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="copyright">
+            © 2026 SHOES SHOP. Tous droits réservés.
+        </div>
+    </footer>
+
+    <script src="js/cart.js"></script>
+
+</body>
+</html>

@@ -5,9 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>SHOES SHOP | Boutique en ligne</title>
-
-    <meta name="description" content="Découvrez notre collection de chaussures, sneakers et accessoires. Livraison partout en Tunisie.">
+    <title>SHOES SHOP | Chaussures & Montres</title>
+    <meta name="description" content="Découvrez notre collection de chaussures homme, femme et montres chez SHOES SHOP.">
 
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -16,124 +15,163 @@
 
     <!-- HEADER -->
     <header class="header">
-        <div class="container navbar">
+        <a href="index.html" class="logo">SHOES<span>SHOP.</span></a>
 
-            <a href="index.html" class="logo">
-                SHOES<span>SHOP.</span>
-            </a>
+        <nav class="navbar">
+            <a href="#home">Accueil</a>
+            <a href="#homme">Homme</a>
+            <a href="#femme">Femme</a>
+            <a href="#montres">Montres</a>
+            <a href="#contact">Contact</a>
+        </nav>
 
-            <nav class="nav-links">
-                <a href="index.html">Accueil</a>
-                <a href="products.html">Chaussures</a>
-                <a href="products.html">Accessoires</a>
-                <a href="#contact">Contact</a>
-            </nav>
+        <a href="cart.html" class="cart-link">
+            Panier <span id="cart-count">0</span>
+        </a>
 
-            <a href="cart.html" class="cart-link">
-                🛒 Panier
-            </a>
-
-        </div>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu">
+            ☰
+        </button>
     </header>
 
-    <!-- HERO SECTION -->
+    <!-- HERO -->
     <main>
-
-        <section class="hero">
-            <div class="container hero-content">
-
-                <div class="hero-text">
-                    <p class="subtitle">NOUVELLE COLLECTION</p>
-
-                    <h1>
-                        STYLE YOUR<br>
-                        EVERY STEP.
-                    </h1>
-
-                    <p class="description">
-                        Découvrez notre collection de chaussures
-                        et accessoires. Le style que vous méritez,
-                        au meilleur prix.
-                    </p>
-
-                    <a href="products.html" class="btn">
-                        DÉCOUVRIR LA COLLECTION →
-                    </a>
-                </div>
-
-                <div class="hero-image">
-                    <img
-                        src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=900"
-                        alt="Sneaker rouge"
-                    >
-                </div>
-
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">SHOES SHOP COLLECTION</p>
+                <h1>Le style commence<br>à vos pieds.</h1>
+                <p>
+                    Découvrez notre sélection de chaussures et montres
+                    pour homme et femme.
+                </p>
+                <a href="#homme" class="btn">Découvrir la collection</a>
             </div>
         </section>
 
-        <!-- CATEGORIES -->
-        <section class="categories container">
+        <!-- INTRODUCTION -->
+        <section class="intro section">
+            <p class="eyebrow">NOTRE UNIVERS</p>
+            <h2>Un style pour chaque occasion</h2>
+            <p>
+                Des chaussures tendance et des montres élégantes
+                pour compléter votre style au quotidien.
+            </p>
+        </section>
 
-            <h2>EXPLOREZ NOS CATÉGORIES</h2>
-
-            <div class="category-grid">
-
-                <a href="products.html" class="category-card">
-                    <div class="category-icon">👟</div>
-                    <h3>CHAUSSURES</h3>
-                    <p>Découvrez notre collection</p>
-                </a>
-
-                <a href="products.html" class="category-card">
-                    <div class="category-icon">⌚</div>
-                    <h3>MONTRES</h3>
-                    <p>Style et élégance</p>
-                </a>
-
-                <a href="products.html" class="category-card">
-                    <div class="category-icon">👜</div>
-                    <h3>ACCESSOIRES</h3>
-                    <p>Complétez votre look</p>
-                </a>
-
+        <!-- MEN -->
+        <section class="collection section" id="homme">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">COLLECTION HOMME</p>
+                    <h2>Chaussures Homme</h2>
+                </div>
+                <span>01 — 05</span>
             </div>
 
+            <div class="products-grid" id="men-products"></div>
+        </section>
+
+        <!-- WOMEN -->
+        <section class="collection section" id="femme">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">COLLECTION FEMME</p>
+                    <h2>Chaussures Femme</h2>
+                </div>
+                <span>01 — 05</span>
+            </div>
+
+            <div class="products-grid" id="women-products"></div>
+        </section>
+
+        <!-- WATCHES -->
+        <section class="watches-section" id="montres">
+            <div class="watch-content">
+                <p class="eyebrow">COLLECTION ACCESSOIRES</p>
+                <h2>Le détail qui fait la différence.</h2>
+                <p>
+                    Découvrez notre sélection de montres
+                    pour homme et femme.
+                </p>
+                <a href="#watch-products" class="btn btn-light">
+                    Découvrir les montres
+                </a>
+            </div>
+        </section>
+
+        <section class="collection section" id="watch-products">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">ÉLÉGANCE AU QUOTIDIEN</p>
+                    <h2>Nos Montres</h2>
+                </div>
+            </div>
+
+            <div class="products-grid" id="watches-products"></div>
         </section>
 
         <!-- ADVANTAGES -->
-        <section class="advantages">
-            <div class="container advantage-grid">
+        <section class="advantages section">
+            <div class="advantage">
+                <span>01</span>
+                <h3>Livraison partout</h3>
+                <p>Nous livrons dans toute la Tunisie.</p>
+            </div>
 
-                <div>
-                    <h3>🚚 Livraison partout</h3>
-                    <p>Dans toute la Tunisie.</p>
-                </div>
+            <div class="advantage">
+                <span>02</span>
+                <h3>Paiement à la livraison</h3>
+                <p>Payez lorsque vous recevez votre commande.</p>
+            </div>
 
-                <div>
-                    <h3>💵 Paiement à la livraison</h3>
-                    <p>Payez à la réception.</p>
-                </div>
-
-                <div>
-                    <h3>⭐ Qualité et style</h3>
-                    <p>Des produits pour tous les styles.</p>
-                </div>
-
+            <div class="advantage">
+                <span>03</span>
+                <h3>Style & tendance</h3>
+                <p>Des modèles pour tous les goûts.</p>
             </div>
         </section>
-
     </main>
 
-    <!-- FOOTER -->
-    <footer class="footer" id="contact">
-        <div class="container">
-            <h2>SHOES SHOP.</h2>
-            <p>Votre style, notre passion.</p>
-            <p>© 2026 SHOES SHOP. Tous droits réservés.</p>
+    <!-- CONTACT -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div>
+                <a href="#home" class="logo footer-logo">
+                    SHOES<span>SHOP.</span>
+                </a>
+                <p>Votre style, notre passion.</p>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p>Téléphone : <a href="tel:+21655380639">55 380 639</a></p>
+                <p>
+                    WhatsApp :
+                    <a href="https://wa.me/21655380639" target="_blank">
+                        Contactez-nous
+                    </a>
+                </p>
+            </div>
+
+            <div class="footer-social">
+                <h3>Suivez-nous</h3>
+                <a href="https://www.facebook.com/share/1A6rDLq46s/" target="_blank">Facebook</a>
+                <a href="https://www.instagram.com/shoes_shop.3002320?fqnt=MXkyOGdsdjd6dWNjMw==" target="_blank">Instagram</a>
+            </div>
+        </div>
+
+        <div class="copyright">
+            © 2026 SHOES SHOP. Tous droits réservés.
         </div>
     </footer>
 
-    <script src="js/main.js"></script>
+    <!-- Supabase library -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
+<!-- Supabase configuration -->
+<script src="js/supabase.js"></script>
+
+<!-- Main JavaScript -->
+<script src="js/main.js"></script>
 </body>
 </html>
