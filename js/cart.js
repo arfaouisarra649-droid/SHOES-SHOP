@@ -1,5 +1,7 @@
 
+
 const CART_KEY = "shoesShopCart";
+const DELIVERY_FEE = 8;
 
 // =====================================
 // CART DATA
@@ -26,10 +28,12 @@ function formatPrice(price) {
 // =====================================
 
 function displayCart() {
+
     const cart = getCart();
 
     const container = document.getElementById("cart-items");
     const subtotalElement = document.getElementById("cart-subtotal");
+    const deliveryElement = document.getElementById("cart-delivery-fee");
     const totalElement = document.getElementById("cart-total");
     const countElement = document.getElementById("cart-count");
     const itemsCountElement = document.getElementById("cart-items-count");
@@ -48,6 +52,11 @@ function displayCart() {
         0
     );
 
+    // Delivery is charged only when cart is not empty
+    const deliveryFee = cart.length > 0 ? DELIVERY_FEE : 0;
+
+    const total = subtotal + deliveryFee;
+
     if (countElement) {
         countElement.textContent = totalQuantity;
     }
@@ -61,11 +70,17 @@ function displayCart() {
         subtotalElement.textContent = formatPrice(subtotal);
     }
 
-    if (totalElement) {
-        totalElement.textContent = formatPrice(subtotal);
+    if (deliveryElement) {
+        deliveryElement.textContent = formatPrice(deliveryFee);
     }
 
+    if (totalElement) {
+        totalElement.textContent = formatPrice(total);
+    }
+
+    // Empty cart
     if (cart.length === 0) {
+
         container.innerHTML = `
             <div class="empty-cart">
                 <div class="empty-cart-icon">🛒</div>
@@ -86,6 +101,7 @@ function displayCart() {
         return;
     }
 
+    // Non-empty cart
     if (checkoutButton) {
         checkoutButton.classList.remove("disabled");
         checkoutButton.removeAttribute("aria-disabled");
@@ -102,6 +118,7 @@ function displayCart() {
             >
 
             <div class="cart-item-info">
+
                 <h3>${escapeHTML(item.name || "")}</h3>
 
                 <p class="cart-item-price">
@@ -109,6 +126,7 @@ function displayCart() {
                 </p>
 
                 <div class="quantity-control">
+
                     <button
                         class="quantity-btn"
                         data-action="decrease"
@@ -124,10 +142,13 @@ function displayCart() {
                         data-id="${escapeHTML(item.id)}"
                         aria-label="Augmenter la quantité"
                     >+</button>
+
                 </div>
+
             </div>
 
             <div class="cart-item-right">
+
                 <strong>
                     ${formatPrice(Number(item.price) * Number(item.quantity))}
                 </strong>
@@ -139,6 +160,7 @@ function displayCart() {
                 >
                     Supprimer
                 </button>
+
             </div>
 
         </article>
@@ -185,6 +207,7 @@ document.addEventListener("click", function(event) {
     }
 
     if (action === "decrease") {
+
         product.quantity = Number(product.quantity) - 1;
 
         if (product.quantity <= 0) {
@@ -201,6 +224,7 @@ document.addEventListener("click", function(event) {
     }
 
     saveCart(cart);
+
     displayCart();
 });
 
@@ -209,6 +233,9 @@ document.addEventListener("click", function(event) {
 // =====================================
 
 document.addEventListener("DOMContentLoaded", function() {
+
     displayCart();
+
     console.log("Shopping cart initialized successfully!");
+
 });

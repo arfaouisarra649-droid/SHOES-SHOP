@@ -1,7 +1,7 @@
 
 const CART_KEY = "shoesShopCart";
 const WHATSAPP_NUMBER = "21693339714";
-const DELIVERY_FEE = 0; // Tarif provisoire
+const DELIVERY_FEE = 8; // Tarif provisoire
 
 function getCart() {
     try {
